@@ -35,6 +35,7 @@ function UnidadViewer({ view, unit }) {
                         items-center
                         justify-center
                         overflow-hidden
+                        py-15
                 ">
                     <img
                         src={unit.tipoUnidad.render3D}
